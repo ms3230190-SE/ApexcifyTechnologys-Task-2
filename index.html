@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apexcify Technologys</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="logo">Apexcify Technologys</div>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#courses">Courses</a></li>
+                <li><a href="#solutions">Solutions</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <h1>Welcome to Apexcify Technologys</h1>
+        <p>Innovative tech solutions and professional courses for your growth.</p>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <h2>About Us</h2>
+        <p>We are a technology company delivering web development, mobile apps, AI solutions, and online courses to empower professionals globally.</p>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services-section">
+        <h2>Our Services</h2>
+        <div class="services-container">
+            <div class="service-card"><h3>Web Development</h3><p>Modern & responsive websites.</p></div>
+            <div class="service-card"><h3>Mobile Apps</h3><p>Custom iOS & Android applications.</p></div>
+            <div class="service-card"><h3>UI/UX Design</h3><p>Engaging and intuitive interfaces.</p></div>
+            <div class="service-card"><h3>Cloud Solutions</h3><p>Secure & scalable cloud infrastructure.</p></div>
+        </div>
+    </section>
+
+    <!-- Courses Section -->
+    <section id="courses" class="courses-section">
+        <h2>Our Courses</h2>
+        <input type="number" id="priceFilter" placeholder="Filter by PKR amount">
+        <div class="course-gallery" id="courseGallery">
+            <div class="course-card" data-price="25000"><h4>Fullstack Web Dev</h4><p>PKR 25,000</p></div>
+            <div class="course-card" data-price="30000"><h4>Python for AI</h4><p>PKR 30,000</p></div>
+            <div class="course-card" data-price="28000"><h4>Mobile App Mastery</h4><p>PKR 28,000</p></div>
+            <div class="course-card" data-price="32000"><h4>Data Science Bootcamp</h4><p>PKR 32,000</p></div>
+            <div class="course-card" data-price="27000"><h4>Cybersecurity Essentials</h4><p>PKR 27,000</p></div>
+            <div class="course-card" data-price="35000"><h4>Blockchain Fundamentals</h4><p>PKR 35,000</p></div>
+            <div class="course-card" data-price="22000"><h4>UI/UX Advanced</h4><p>PKR 22,000</p></div>
+            <div class="course-card" data-price="40000"><h4>Cloud Architecture</h4><p>PKR 40,000</p></div>
+            <div class="course-card" data-price="26000"><h4>React & Redux</h4><p>PKR 26,000</p></div>
+            <div class="course-card" data-price="28000"><h4>Node.js Advanced</h4><p>PKR 28,000</p></div>
+            <div class="course-card" data-price="33000"><h4>AI & ML Projects</h4><p>PKR 33,000</p></div>
+            <div class="course-card" data-price="38000"><h4>DevOps Professional</h4><p>PKR 38,000</p></div>
+        </div>
+
+        <div class="gallery-nav">
+            <button id="prevCourse">Previous</button>
+            <button id="nextCourse">Next</button>
+        </div>
+    </section>
+
+    <!-- Course Modal -->
+    <div id="courseModal" class="modal">
+        <div class="modal-content">
+            <span class="closeModal">&times;</span>
+            <h2 id="modalCourseTitle"></h2>
+            <p><strong>Price:</strong> <span id="modalCoursePrice"></span></p>
+            <h3>Enrollment Procedure:</h3>
+            <ol>
+                <li>Visit our website and select the course.</li>
+                <li>Click on 'Enroll Now' and fill out the registration form.</li>
+                <li>Make payment via online banking or credit card.</li>
+                <li>Receive confirmation email with login credentials.</li>
+                <li>Start learning instantly on our online platform.</li>
+            </ol>
+            <button id="enrollButton">Enroll Now</button>
+        </div>
+    </div>
+
+    <!-- Solutions Section -->
+    <section id="solutions" class="solutions-section">
+        <h2>Our Solutions & Technologies</h2>
+        <div class="solutions-gallery">
+            <div class="solution-card"><h4>AI Platform</h4><p>Advanced AI solutions for enterprises</p></div>
+            <div class="solution-card"><h4>Cloud Infrastructure</h4><p>Scalable & secure cloud services</p></div>
+            <div class="solution-card"><h4>IoT Solutions</h4><p>Smart devices & connected ecosystems</p></div>
+            <div class="solution-card"><h4>Blockchain</h4><p>Secure decentralized applications</p></div>
+            <div class="solution-card"><h4>AR/VR Experiences</h4><p>Immersive training & simulations</p></div>
+            <div class="solution-card"><h4>Mobile Platforms</h4><p>Custom iOS & Android applications</p></div>
+            <div class="solution-card"><h4>Web Solutions</h4><p>Modern websites & web apps</p></div>
+            <div class="solution-card"><h4>Data Analytics</h4><p>Business intelligence & insights</p></div>
+        </div>
+        <div class="gallery-nav">
+            <button id="prevSolution">Previous</button>
+            <button id="nextSolution">Next</button>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <h2>Contact Us</h2>
+        <p>Email: info@apexcify.com</p>
+        <p>Phone: +92 300 0000000</p>
+        <p>Address: 123 Tech Street, Karachi, Pakistan</p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 Apexcify Technologys. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
